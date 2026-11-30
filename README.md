@@ -1,6 +1,6 @@
 # BankerBot: Automated Conversational AI Infrastructure with Amazon Lex V2
 
-Successfully designed, configured, and tested a multi-stage conversational AI chatbot framework (BankerBot*) using Amazon Lex V2 within the AWS Management Console to simulate and automate enterprise financial transactions and data validation workflows as a personal development project. 
+Successfully designed, configured, and tested a multi-stage conversational AI chatbot framework (BankerBot) using Amazon Lex V2 within the AWS Management Console to simulate and automate enterprise financial transactions and data validation workflows as a personal development project. 
 
 This project was completed as an end-to-end development series, shifting from manual console configurations to fully automated Infrastructure-as-Code (IaC) deployment.
 
