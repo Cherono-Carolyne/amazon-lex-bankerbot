@@ -42,7 +42,7 @@ Observability: Amazon CloudWatch (Log Analysis & Error Debugging)
 
 ## Lessons Learned & Troubleshooting
 Strict Input Prerequisites: Discovered that input context tags behave as rigid prerequisite gates. Follow-up intents will not trigger in the test console unless the corresponding output intent executes first to initialize the context window.
-IaaC Permission Gotchas: Encountered an operational hurdle where the CloudFormation stack successfully created resources but lacked the required resource-based permissions to invoke Lambda. Resolved this by manually adjusting the function’s IAM policy to allow principal access (`://amazonaws.com`) from the specific Lex alias ARN.
+IaC Permission Gotchas: Encountered an operational hurdle where the CloudFormation stack successfully created resources but lacked the required resource-based permissions to invoke Lambda. Resolved this by manually adjusting the function’s IAM policy to allow principal access (`://amazonaws.com`) from the specific Lex alias ARN.
 
 ## Conversational Test Execution
 Below is a demonstration of the functional dialogue flow tracking user inputs across active intents natively:
